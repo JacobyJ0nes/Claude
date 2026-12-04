@@ -16,9 +16,8 @@ class Config:
     ALPACA_SECRET_KEY = _required("ALPACA_SECRET_KEY")
     ALPACA_PAPER = True
 
-    # Quiver Quantitative (congress trading disclosures)
-    QUIVER_API_KEY = _required("QUIVER_API_KEY")
-    QUIVER_BASE_URL = os.environ.get("QUIVER_BASE_URL", "https://api.quiverquant.com/beta")
+    # Financial Modeling Prep (congress trading disclosures — free tier at financialmodelingprep.com)
+    FMP_API_KEY = _required("FMP_API_KEY")
 
     # Email (Gmail SMTP with app password)
     GMAIL_ADDRESS = _required("GMAIL_ADDRESS")

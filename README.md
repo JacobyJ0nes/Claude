@@ -10,8 +10,9 @@ into an Alpaca **paper** trading account, and emails a summary.
 ### 1. Required accounts/keys
 
 - **Alpaca** (paper trading) — API key + secret from your paper account dashboard.
-- **Quiver Quantitative** — sign up at quiverquant.com and get an API key for
-  the congress trading endpoint.
+- **Financial Modeling Prep (FMP)** — sign up at [financialmodelingprep.com](https://financialmodelingprep.com)
+  for a free API key (250 req/day free tier). If senate/house trading endpoints return
+  "Exclusive endpoint" your free tier doesn't cover it; their Starter plan (~$14/mo) does.
 - **Gmail app password** — Google Account > Security > App Passwords (requires
   2-Step Verification enabled on the Gmail account).
 
@@ -22,7 +23,7 @@ add each of:
 
 - `ALPACA_API_KEY`
 - `ALPACA_SECRET_KEY`
-- `QUIVER_API_KEY`
+- `FMP_API_KEY`
 - `GMAIL_ADDRESS`
 - `GMAIL_APP_PASSWORD`
 - `EMAIL_TO` (optional — defaults to `GMAIL_ADDRESS`)

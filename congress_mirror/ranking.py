@@ -4,7 +4,7 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 
 from .alpaca_client import AlpacaClient
-from .quiver_client import parse_amount_midpoint
+from .fmp_client import parse_amount_midpoint
 
 
 @dataclass

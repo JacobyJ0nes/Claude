@@ -12,7 +12,7 @@ import traceback
 from .alpaca_client import AlpacaClient
 from .config import Config
 from .emailer import build_summary, send_email
-from .quiver_client import QuiverClient
+from .fmp_client import FmpClient
 from .ranking import rank_top_performers, simulate_members
 
 
@@ -24,8 +24,8 @@ def run():
         print("Not near market open right now; exiting without action.")
         return
 
-    quiver = QuiverClient(config)
-    trades = quiver.fetch_recent_trades(config.LOOKBACK_DAYS)
+    fmp = FmpClient(config)
+    trades = fmp.fetch_recent_trades(config.LOOKBACK_DAYS)
     members = simulate_members(trades, alpaca)
     top_members = rank_top_performers(
         members, alpaca, config.ACTIVE_TRADE_THRESHOLD, config.TOP_N
